@@ -1,0 +1,20 @@
+{
+  "TaskName": "highworkload",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 200.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 52.995,
+  "RecordingType": "continuous",
+  "EEGReference": "A1 for left scalp electrodes and A2 for right scalp electrodes, as encoded in upstream channel names",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 16,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 16,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Hard multitasking",
+  "MISCChannelCount": 16,
+  "ManufacturersModelName": "KT88-3200"
+}

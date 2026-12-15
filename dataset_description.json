@@ -1,0 +1,29 @@
+{
+  "Name": "iNCog-EEG (ideal vs. Noisy Cognitive EEG for Workload Assessment) Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Fariya Bintay Shafi",
+    "Md. Faysal Ahamed",
+    "Amith Khandakar"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.30003127.v2",
+      "URL": "https://figshare.com/articles/dataset/iNCog-EEG_ideal_vs_Noisy_Cognitive_EEG_for_Workload_Assessment_Dataset/30003127/2",
+      "Version": "2"
+    }
+  ],
+  "EthicsApprovals": [
+    "Ethical approval was granted by the Ethical Review Committee of Apollo Clinic - JMI Specialized Hospital, Dhaka, Bangladesh (IRB #AC-02-2025)."
+  ],
+  "Version": "1.0.0",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "Description": "EDF to BrainVision conversion and removal of identifying header fields; no signal preprocessing."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+filename	acq_time
+eeg/sub-25_task-highworkload_eeg.vhdr	n/a
+eeg/sub-25_task-lowworkload_eeg.vhdr	n/a
+eeg/sub-25_task-moderateworkload_eeg.vhdr	n/a
+eeg/sub-25_task-rest_eeg.vhdr	n/a

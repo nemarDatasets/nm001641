@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Converted all 160 EDF recordings from https://doi.org/10.6084/m9.figshare.30003127.v2 to BrainVision; removed identifying header fields and acquisition dates.
