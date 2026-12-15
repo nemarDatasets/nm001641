@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Fariya Bintay Shafi": {},
+    "Md. Faysal Ahamed": {},
+    "Amith Khandakar": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30003127.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001641",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001641",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "iNCog-EEG (ideal vs. Noisy Cognitive EEG for Workload Assessment) Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "209 MB (161 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "iNCog-EEG is a BIDS conversion of 160 raw EEG recordings from 40 participants, covering a resting baseline and three multitasking workload levels (low, moderate, high). Multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Recordings include clean data for the first 30 participants and noisy data for the final 10, supporting cognitive workload assessment under ideal and noisy conditions.",
+  "methods_description": "Each recording has 32 channels: 16 scalp EEG channels referenced to A1/A2 and 16 additional channels kept as MISC. The sampling rate is 200 Hz. Source EDF files were converted to BrainVision format with MNE-BIDS, with identifying header fields removed. No filtering, re-referencing, downsampling or artifact rejection was applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "cognitive workload"
+    },
+    {
+      "term": "multitasking"
+    },
+    {
+      "term": "noisy EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "67d5538caf955328194f70863dd3680a928e48b587f16c5f7f06524be9b0c783"
+}
