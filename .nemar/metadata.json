@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iNCog-EEG (ideal vs. Noisy Cognitive EEG for Workload Assessment) Dataset",
-  "description": "This dataset contains 160 raw EEG recordings from 40 participants, covering a resting baseline and three multitasking workload levels (low, moderate, high). Multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. The first 30 participants have clean recordings and the final 10 have noisy recordings, supporting workload assessment under ideal and noisy conditions. Recordings are converted to BIDS BrainVision format.",
-  "methods_description": "Each recording has 32 channels sampled at 200 Hz: 16 scalp EEG channels referenced to A1/A2 and 16 additional channels retained as MISC. Source EDF files were converted to BrainVision with MNE-BIDS, with identifying header fields removed. No filtering, re-referencing, downsampling or artifact rejection was applied. Recordings last 53 to 93 seconds each.",
+  "description": "This dataset provides 160 raw EEG recordings from 40 participants performing a resting baseline and three levels of multitasking workload (low, moderate, high). The multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Source groups include clean recordings (first 30 participants) and noisy recordings (final 10), supporting cognitive workload assessment under ideal and noisy conditions. Data were converted from EDF to BrainVision format in BIDS.",
+  "methods_description": "EEG was recorded at 200 Hz with 32 channels per recording: 16 scalp EEG channels referenced to A1/A2 and 16 additional unlabeled leads retained as MISC. Participants completed a resting baseline and low, moderate and high workload multitasking conditions. Recordings last 53 to 93 seconds each. Conversion from EDF to BrainVision used MNE-BIDS with removal of identifying header fields and no signal preprocessing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,12 @@
       "term": "noisy EEG"
     },
     {
-      "term": "resting state"
+      "term": "mental workload assessment"
     },
     {
-      "term": "N-back"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -54,7 +56,7 @@
     "eeg"
   ],
   "sizes": [
-    "209 MB (161 files)"
+    "418 MB (321 files)"
   ],
   "formats": [
     ".eeg",
@@ -63,7 +65,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "4ad1518ab45330f0654acd2df5be408c405c669915796cffaacbee9a09a43ee3"
+  "source_hash": "9f3fbe508d9338466f80c14cbbcb8e5789fb603326d7b6933f62a98b4a74aef9"
 }
