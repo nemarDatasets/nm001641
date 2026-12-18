@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iNCog-EEG (ideal vs. Noisy Cognitive EEG for Workload Assessment) Dataset",
-  "description": "This dataset provides 160 raw EEG recordings from 40 participants performing a resting baseline and three levels of multitasking workload (low, moderate, high). The multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Source groups include clean recordings (first 30 participants) and noisy recordings (final 10), supporting cognitive workload assessment under ideal and noisy conditions. Data were converted from EDF to BrainVision format in BIDS.",
-  "methods_description": "EEG was recorded at 200 Hz with 32 channels per recording: 16 scalp EEG channels referenced to A1/A2 and 16 additional unlabeled leads retained as MISC. Participants completed a resting baseline and low, moderate and high workload multitasking conditions. Recordings last 53 to 93 seconds each. Conversion from EDF to BrainVision used MNE-BIDS with removal of identifying header fields and no signal preprocessing.",
+  "description": "iNCog-EEG is a collection of 160 raw EEG recordings from 40 participants, covering a resting baseline and three levels of multitasking workload (low, moderate, high). Multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Recordings were made with 16 scalp EEG channels plus 16 additional leads at 200 Hz. The first 30 participants form a clean-recording group and the final 10 a noisy-recording group, supporting workload assessment under ideal and noisy conditions.",
+  "methods_description": "Recordings used 32 channels at 200 Hz: 16 scalp EEG channels referenced to A1/A2 and 16 additional leads of undocumented physiological type, retained as MISC. Participants completed a resting baseline and low, moderate and high multitasking workload phases. The original EDF files were converted to BrainVision format with MNE-BIDS, with no filtering, re-referencing, downsampling or artifact rejection.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "noisy EEG"
     },
     {
-      "term": "mental workload assessment"
+      "term": "resting state"
     },
     {
       "term": "Electroencephalography",
@@ -68,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9f3fbe508d9338466f80c14cbbcb8e5789fb603326d7b6933f62a98b4a74aef9"
+  "source_hash": "ad60ada1cd9b2da9df02f38b2215d41d16ff7e9e9ddd7ee6dbc01a50d3f04f66"
 }
