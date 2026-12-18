@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iNCog-EEG (ideal vs. Noisy Cognitive EEG for Workload Assessment) Dataset",
-  "description": "iNCog-EEG is a collection of 160 raw EEG recordings from 40 participants, covering a resting baseline and three levels of multitasking workload (low, moderate, high). Multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Recordings were made with 16 scalp EEG channels plus 16 additional leads at 200 Hz. The first 30 participants form a clean-recording group and the final 10 a noisy-recording group, supporting workload assessment under ideal and noisy conditions.",
-  "methods_description": "Recordings used 32 channels at 200 Hz: 16 scalp EEG channels referenced to A1/A2 and 16 additional leads of undocumented physiological type, retained as MISC. Participants completed a resting baseline and low, moderate and high multitasking workload phases. The original EDF files were converted to BrainVision format with MNE-BIDS, with no filtering, re-referencing, downsampling or artifact rejection.",
+  "description": "iNCog-EEG is an EEG dataset for cognitive workload assessment that contrasts ideal (clean) and noisy recordings. It includes 160 recordings from 40 participants covering a resting baseline and three multitasking workload levels (low, moderate, high). Multitasking combined mathematics, N-back memory matching, object tracking and response inhibition. Each recording has 16 scalp EEG channels and 16 additional unlabeled channels, sampled at 200 Hz.",
+  "methods_description": "Each recording contains 32 channels, 16 scalp EEG channels referenced to A1/A2 and 16 additional channels of undocumented type, sampled at 200 Hz. Participants completed a resting baseline and multitasking at three workload levels. The original EDF files were converted to BrainVision format with MNE-BIDS, with no filtering, re-referencing or artifact rejection. The first 30 participants are labeled clean and the last 10 noisy in the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "noisy EEG"
     },
     {
-      "term": "resting state"
+      "term": "N-back"
     },
     {
       "term": "Electroencephalography",
@@ -68,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ad60ada1cd9b2da9df02f38b2215d41d16ff7e9e9ddd7ee6dbc01a50d3f04f66"
+  "source_hash": "6e1a6302f29ac62bdc646a287d695b457314b8b26906b1b53d0b3c3ebd899cb5"
 }
