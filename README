@@ -22,3 +22,7 @@ Multitasking combines mathematics, N-back memory matching, object tracking and r
 
 Ethics
 The pinned registry states: "Ethical approval was granted by the Ethical Review Committee of Apollo Clinic - JMI Specialized Hospital, Dhaka, Bangladesh (IRB #AC-02-2025)."
+
+
+## Participants
+All optional demographic columns in participants.tsv are n/a (not provided in the upstream release).

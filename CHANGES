@@ -1,3 +1,6 @@
+1.0.2 2026-12-18
+  - Removed duplicate MISCChannelCount key from EEG JSON sidecars (keeping standard MiscChannelCount=16); documented n/a demographic columns in README.
+
 1.0.1 2026-12-16
   - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
 
